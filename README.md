@@ -28,19 +28,20 @@
 ```csharp
 var fayaz = new Developer
 {
-    Name        = "Muhammad Fayaz",
-    Location    = "Islamabad, Pakistan",
-    CurrentRole = new[] {
-        "Software Engineer _ HBL MFB "
-        "Lead Developer @ LTS — SaaS Case Management Platform"
+    Name         = "Muhammad Fayaz",
+    Location     = "Islamabad, Pakistan",
+    CurrentRole  = new[] {
+        "Full Stack .NET Developer @ Netrex Solutions",
+        "Tech Lead @ LTS | SaaS Case Management Platform"
     },
-    PreviousRole = "Full-Stack .NET Developer @ Netrex Solutions , Full Stack Intern(.Net + React) _ 10pearls Pakistan",
-    Education    = "BS Computer Science — CGPA 3.93/4.00",
+    Experience   = "1.5+ years building production web applications",
+    Education    = "BS Computer Science | CGPA 3.93/4.00",
     Achievement  = "AWS DevArena 2026 Winner 🏆",
-    Stack        = new[] { "ASP.NET Core", "React", "Blazor", "PostgreSQL", "CQRS" },
+    Stack        = new[] { "ASP.NET Core", "React", "Next.js", "Blazor", "PostgreSQL", "SQL Server" },
     Architecture = new[] { "Clean Architecture", "Vertical Slice", "CQRS", "Repository Pattern" },
-    AITools      = new[] { "Claude", "Cursor", "GitHub Copilot", "Lovable", "Codex" },
-    OpenTo       = ".NET / Fullstack Roles",
+    DevOps       = new[] { "Docker", "GitHub Actions CI/CD", "Azure" },
+    AITools      = new[] { "Claude Code", "Cursor", "GitHub Copilot", "Lovable", "Codex" },
+    OpenTo       = "Remote / Hybrid .NET & Full Stack Roles",
     Email        = "mfayaz21703@gmail.com"
 };
 ```
@@ -55,7 +56,7 @@ var fayaz = new Developer
 
 </div>
 
-Won **AWS DevArena 2026** for **Litigation Tracking System (LTS)** — a SaaS case management platform built for law firms and legal departments.
+Won **AWS DevArena 2026** for **Litigation Tracking System (LTS)**, a SaaS case management platform built for law firms and legal departments.
 
 ---
 
@@ -65,40 +66,20 @@ Won **AWS DevArena 2026** for **Litigation Tracking System (LTS)** — a SaaS ca
 <tr>
 <td width="50%">
 
-### 🔵 LTS — Litigation Tracking System
-**Lead Developer**
+### 🔵 Netrex Solutions
+**Full Stack .NET Developer**
+`Jan 2025 – Present` | Full-time, Hybrid
+
+Contributed to **10+ production web applications** for local and international clients, working across every phase: requirements, database design, backend APIs, frontend UI, testing, and deployment. Built with **ASP.NET Core**, **Blazor**, **React**, **EF Core**, **SQL Server**, and **PostgreSQL** using **Clean Architecture**, **JWT** auth, **Docker**, and **GitHub Actions** CI/CD.
+
+</td>
+<td width="50%">
+
+### 🔵 LTS: Litigation Tracking System
+**Tech Lead**
 `Apr 2026 – Present` | Remote
 
-Building a **SaaS case management platform** for law firms with a 7-member team. Architected Vertical Slice + CQRS backend and Feature Sliced Design frontend. Won **AWS DevArena 2026** for this project.
-
-</td>
-<td width="50%">
-
-### 🔵 10Pearls Pakistan
-**.NET Fullstack Developer**
-`Apr 2026 – Jun 2026` | Remote
-
-Built a fullstack application using **ASP.NET Core** and **ReactJS** covering JWT auth, role-based access control, logging with **Serilog**, and unit testing with **xUnit** and **SonarQube**.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🔵 Netrex Solutions
-**Full-Stack .NET Developer**
-`Jan 2025 – Mar 2026` | DI Khan, Pakistan
-
-Built fullstack web applications and RESTful APIs using **ASP.NET Core**, **Blazor**, and **EF Core**. Applied **Clean Architecture** and worked with **SQL Server** and **PostgreSQL** across multiple projects.
-
-</td>
-<td width="50%">
-
-### 🔵 Dev Weekends
-**Software Engineer**
-`Nov 2025 – Present` | Remote
-
-Part of the Dev Weekends community working on DSA, system design, full stack engineering, AI integration, and DevOps under guidance of experienced mentors.
+Leading a 7-member team building a **SaaS case management platform** for law firms. Architected the **Vertical Slice + CQRS** backend and the **Feature Sliced Design** frontend. Won **AWS DevArena 2026** for this project.
 
 </td>
 </tr>
@@ -113,15 +94,18 @@ Part of the Dev Weekends community working on DSA, system design, full stack eng
 <td width="50%">
 
 ### ⚖️ Litigation Tracking System (LTS)
-> SaaS Case Management Platform for Law Firms — 🏆 AWS DevArena 2026 Winner
+> SaaS Case Management Platform for Law Firms | 🏆 AWS DevArena 2026 Winner
 
 ![ASP.NET](https://img.shields.io/badge/ASP.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![React](https://img.shields.io/badge/React+TS-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-- 🏗️ **Lead Developer** — architected Vertical Slice + CQRS backend
-- ⚛️ React + Vite + TypeScript with Feature Sliced Design + Zustand
+- 🏗️ **Tech Lead**: architected Vertical Slice + CQRS backend
+- ⚛️ React + Vite + TypeScript with Feature Sliced Design + Zustand, plus a Next.js landing page
 - ⚙️ MediatR · Hangfire · FluentValidation · Serilog
+- 🐳 Docker · GitHub Actions CI/CD
 - 🗄️ PostgreSQL live on **Neon** · Cloudinary for files
 - 📋 Jira · Agile/Scrum · 7-member team
 
@@ -136,48 +120,34 @@ Part of the Dev Weekends community working on DSA, system design, full stack eng
 ![ASP.NET](https://img.shields.io/badge/ASP.NET_9-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 - 🧩 5 modules: User · Payment · Cart · Product · Seller
-- 💳 Owned **Payment & Payout** + **User Management** end-to-end
-- 🎨 Built main theme with Blazor · Bootstrap · JavaScript
-- 🗄️ PostgreSQL live on **Render** · Cloudinary integration
+- 💳 Owned **Payment & Payout** (wallet-based, admin-verified approvals) + **User Management** end to end
+- 🎨 Built the Blazor storefront with Bootstrap · JavaScript
+- ☁️ Azure Blob Storage · Cloudinary · PostgreSQL live on **Render**
 - 🏛️ Clean Architecture · JWT · FluentValidation · Serilog
+- 🐳 Docker · CI/CD
 
 [🔗 Backend](https://github.com/Asim-AKM/Netrex_ECommerce) · [🔗 Frontend](https://github.com/Asim-AKM/Netrex_ECommerce_Frontend)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td colspan="2">
 
 ### 📋 Online Complaint Management System
 > Multi-Role Complaint Tracking Platform
 
 ![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 
-- 👥 Separate user & admin dashboards
-- ⚡ Real-time UI with AJAX · no full page reloads
+- 👥 Separate user & admin dashboards for submitting, tracking, and resolving complaints
+- ⚡ Real-time UI with AJAX and jQuery · no full page reloads
 - 📊 Admin reporting and filtering features
 
 [🔗 GitHub](https://github.com/fayaz921/Online-Complaint-Managment-System)
-
-</td>
-<td width="50%">
-
-### 🏫 School Management System
-> Desktop Application for School Administration
-
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![Windows Forms](https://img.shields.io/badge/Windows_Forms-0078D4?style=flat-square&logo=windows&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-
-- 🎓 Student enrollment · Staff records · Fee tracking
-- 📅 Class scheduling in one integrated system
-- ⚙️ ADO.NET with stored procedures
-
-[🔗 GitHub](https://github.com/fayaz921/SchoolManagmentSystem_DevFayaz)
 
 </td>
 </tr>
@@ -200,33 +170,49 @@ Part of the Dev Weekends community working on DSA, system design, full stack eng
 ### Backend
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Web API](https://img.shields.io/badge/Web_API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![MediatR](https://img.shields.io/badge/MediatR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Hangfire](https://img.shields.io/badge/Hangfire-2C3E50?style=for-the-badge)
 
 ### Frontend
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-2C3E50?style=for-the-badge)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 
-### Databases & Tools
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+### Databases, Messaging & Caching
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+
+### Cloud & DevOps
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 
 ### Architecture & Practices
 ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-2C3E50?style=for-the-badge)
 ![CQRS](https://img.shields.io/badge/CQRS-2C3E50?style=for-the-badge)
 ![Vertical Slice](https://img.shields.io/badge/Vertical_Slice-2C3E50?style=for-the-badge)
 ![Agile](https://img.shields.io/badge/Agile/Scrum-2C3E50?style=for-the-badge)
+![xUnit](https://img.shields.io/badge/xUnit-2C3E50?style=for-the-badge)
+
+### Tools
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 ### AI Tools
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=github&logoColor=white)
 ![Lovable](https://img.shields.io/badge/Lovable-FF69B4?style=for-the-badge)
@@ -240,7 +226,7 @@ Part of the Dev Weekends community working on DSA, system design, full stack eng
 
 | Certificate | Issuer | Year |
 |-------------|--------|------|
-| 🏆 Advance Web Application Development — Grade A | NAVTTC, Govt. of Pakistan | 2026 |
+| 🏆 Advanced Web Application Development (Grade A) | NAVTTC, Govt. of Pakistan | 2026 |
 | 🏆 Web Development | UET Peshawar / KP-RETP | 2025 |
 | 🏆 Google AI Essentials | Google | 2025 |
 
@@ -270,6 +256,9 @@ Part of the Dev Weekends community working on DSA, system design, full stack eng
 <a href="https://www.linkedin.com/in/muhammad-fayaz-10b73434b">
   <img src="https://img.shields.io/badge/LinkedIn-Muhammad_Fayaz-0a66c2?style=for-the-badge&logo=linkedin" />
 </a>
+<a href="https://fayaz-portfolio.mfayaz21703.workers.dev">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 <a href="https://x.com/Dev_MFM921">
   <img src="https://img.shields.io/badge/Twitter-@Dev_MFM921-000000?style=for-the-badge&logo=x" />
 </a>
@@ -289,6 +278,6 @@ Part of the Dev Weekends community working on DSA, system design, full stack eng
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
 
-<sub>⭐ From <a href="https://github.com/fayaz921">Muhammad Fayaz</a> — Built with passion for .NET & Clean Code</sub>
+<sub>⭐ From <a href="https://github.com/fayaz921">Muhammad Fayaz</a> | Built with passion for .NET & Clean Code</sub>
 
 </div>
