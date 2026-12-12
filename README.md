@@ -32,7 +32,7 @@ var fayaz = new Developer
     Location     = "Islamabad, Pakistan",
     CurrentRole  = new[] {
         "Full Stack .NET Developer @ Netrex Solutions",
-        "Founder @ Zwanex (freelance) | Tech Lead of LTS"
+        "Founder @ Zwanex | Tech Lead of LTS"
     },
     Experience   = "2+ years",
     Education    = "BS Computer Science | CGPA 3.93/4.00",
