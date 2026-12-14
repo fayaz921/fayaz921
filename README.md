@@ -32,7 +32,7 @@ var fayaz = new Developer
     Location     = "Islamabad, Pakistan",
     CurrentRole  = new[] {
         "Full Stack .NET Developer @ Netrex Solutions",
-        "Founder @ Zwanex | Tech Lead of LTS"
+        "Founder @ Zwanex https://zwanex.com/ | Tech Lead of LTS"
     },
     Experience   = "2+ years",
     Education    = "BS Computer Science | CGPA 3.93/4.00",
@@ -79,7 +79,7 @@ Build full-stack web applications for local and international clients with **C#*
 
 ### 🔵 Zwanex
 **Founder & Full Stack Developer**
-`Apr 2026 – Present` | Self-employed / Freelance
+`Apr 2026 – Present` |(https://zwanex.com/)
 
 Freelance software projects for local and international clients, covering database design, APIs, frontend, and deployment. Building **LTS**, Zwanex's core product: a SaaS case management platform for lawyers, currently in testing. Use **Claude Code**, **Cursor**, and the **BMAD method** to plan and deliver client work.
 
